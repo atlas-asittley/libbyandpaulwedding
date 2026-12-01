@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Libby &amp; Paul</title>
+<meta name="description" content="Libby and Paul are engaged. Wedding details to follow.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Inter:wght@300;400;500&display=swap">
+<style>
+  :root{
+    --bg:#faf7f2; --panel:#ffffff; --ink:#2b2622; --muted:#7a6f66;
+    --rule:#e2d9cd; --accent:#8a6a4f; --accent-soft:#b89b7e;
+    color-scheme:light;
+  }
+  @media (prefers-color-scheme:dark){
+    :root:not([data-theme="light"]){
+      --bg:#14110f; --panel:#1c1816; --ink:#f0e9e1; --muted:#a2958a;
+      --rule:#342c26; --accent:#d8b490; --accent-soft:#8d7259;
+      color-scheme:dark;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#14110f; --panel:#1c1816; --ink:#f0e9e1; --muted:#a2958a;
+    --rule:#342c26; --accent:#d8b490; --accent-soft:#8d7259;
+    color-scheme:dark;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{
+    background:var(--bg); color:var(--ink);
+    font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    font-weight:300; line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{
+    max-width:720px; margin:0 auto;
+    padding-left:max(20px, env(safe-area-inset-left,0px));
+    padding-right:max(20px, env(safe-area-inset-right,0px));
+    padding-block:clamp(56px,11vh,110px);
+  }
+  .eyebrow{
+    font-size:.72rem; letter-spacing:.26em; text-transform:uppercase;
+    color:var(--accent); margin:0 0 clamp(26px,5vh,44px);
+  }
+  h1{
+    font-family:"Cormorant Garamond",Georgia,serif;
+    font-weight:300; font-size:clamp(3.1rem,15vw,6.2rem);
+    line-height:1.02; margin:0; text-wrap:balance; letter-spacing:-.01em;
+  }
+  h1 .amp{display:block; font-style:italic; font-size:.42em; color:var(--accent-soft); margin:.18em 0; letter-spacing:.02em}
+  .rule{height:1px; background:var(--rule); margin:clamp(34px,6vh,54px) 0; border:0}
+  .lede{
+    font-family:"Cormorant Garamond",Georgia,serif;
+    font-size:clamp(1.3rem,4.4vw,1.72rem); line-height:1.5;
+    margin:0 0 1.1em; max-width:34ch;
+  }
+  p{margin:0 0 1.15em; max-width:60ch; color:var(--muted)}
+  .card{
+    background:var(--panel); border:1px solid var(--rule); border-radius:3px;
+    padding:clamp(22px,5vw,34px); margin:clamp(34px,6vh,52px) 0;
+  }
+  .card h2{
+    font-family:Inter,sans-serif; font-size:.72rem; font-weight:500;
+    letter-spacing:.2em; text-transform:uppercase; color:var(--accent);
+    margin:0 0 .9em;
+  }
+  .card p:last-child{margin-bottom:0}
+  .gallery{
+    display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:12px; margin:clamp(30px,5vh,46px) 0;
+  }
+  .frame{
+    aspect-ratio:4/5; background:var(--panel);
+    border:1px solid var(--rule); border-radius:2px;
+    display:grid; place-items:center; min-width:0;
+  }
+  .frame span{
+    font-size:.66rem; letter-spacing:.16em; text-transform:uppercase;
+    color:var(--rule);
+  }
+  footer{
+    margin-top:clamp(46px,8vh,76px); padding-top:26px;
+    border-top:1px solid var(--rule);
+    font-size:.78rem; letter-spacing:.04em; color:var(--muted);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="eyebrow">Save the date &middot; date to come</p>
+
+  <h1>Libby<span class="amp">and</span>Paul</h1>
+
+  <hr class="rule">
+
+  <p class="lede">They said yes on the twenty-eighth of November, two thousand twenty-six.</p>
+
+  <p>Everything else &mdash; the when, the where, the how to get there &mdash; is still being
+    decided. This page is where it will appear as they settle it, so there is nothing to
+    keep track of and nothing to lose. One address, and it stays the same.</p>
+
+  <div class="gallery">
+    <div class="frame"><span>Photos soon</span></div>
+    <div class="frame"><span>Photos soon</span></div>
+    <div class="frame"><span>Photos soon</span></div>
+  </div>
+
+  <div class="card">
+    <h2>What will live here</h2>
+    <p>The date and the place once they are set. Travel and lodging for anyone coming in.
+      A registry, if they want one. An RSVP, when it is time. Photographs, before and after.</p>
+  </div>
+
+  <div class="card">
+    <h2>For Libby &amp; Paul</h2>
+    <p>This site is yours. The address is registered and paid for, and it can be changed
+      into whatever you want it to be &mdash; say the word and it gets built.</p>
+  </div>
+
+  <footer>
+    libbyandpaulwedding.com &middot; a gift, Christmas 2026
+  </footer>
+</div>
+</body>
+</html>
