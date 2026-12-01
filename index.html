@@ -72,13 +72,18 @@
     gap:12px; margin:clamp(30px,5vh,46px) 0;
   }
   .frame{
-    aspect-ratio:4/5; background:var(--panel);
-    border:1px solid var(--rule); border-radius:2px;
-    display:grid; place-items:center; min-width:0;
+    aspect-ratio:4/5; background:var(--panel); overflow:hidden;
+    border:1px solid var(--rule); border-radius:2px; min-width:0;
   }
-  .frame span{
-    font-size:.66rem; letter-spacing:.16em; text-transform:uppercase;
-    color:var(--rule);
+  .frame img{width:100%; height:100%; object-fit:cover; display:block; max-width:100%}
+  .hero{
+    margin:clamp(30px,5vh,46px) 0 0; border:1px solid var(--rule);
+    border-radius:2px; overflow:hidden; background:var(--panel);
+  }
+  .hero img{width:100%; height:auto; display:block; max-width:100%}
+  .caption{
+    font-size:.72rem; letter-spacing:.14em; text-transform:uppercase;
+    color:var(--muted); margin:.9em 0 0;
   }
   footer{
     margin-top:clamp(46px,8vh,76px); padding-top:26px;
@@ -101,10 +106,16 @@
     decided. This page is where it will appear as they settle it, so there is nothing to
     keep track of and nothing to lose. One address, and it stays the same.</p>
 
+  <div class="hero">
+    <img src="photos/beach.jpg" alt="Libby and Paul on a grey-pebble beach in Taiwan, the ring just on her hand"
+         width="1800" height="1013" loading="eager">
+  </div>
+  <p class="caption">Taiwan, the day it happened</p>
+
   <div class="gallery">
-    <div class="frame"><span>Photos soon</span></div>
-    <div class="frame"><span>Photos soon</span></div>
-    <div class="frame"><span>Photos soon</span></div>
+    <div class="frame"><img src="photos/ring.jpg" alt="Libby and Paul on a bench, just after the proposal" width="1200" height="1500" loading="lazy"></div>
+    <div class="frame"><img src="photos/ball.jpg" alt="Libby and Paul dressed for the ball" width="1200" height="1500" loading="lazy"></div>
+    <div class="frame"><img src="photos/bench.jpg" alt="Libby and Paul laughing together on the bench" width="1200" height="1500" loading="lazy"></div>
   </div>
 
   <div class="card">
